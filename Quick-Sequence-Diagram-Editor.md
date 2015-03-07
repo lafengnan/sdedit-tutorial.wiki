@@ -1,7 +1,7 @@
 
 该文档翻译自sdedit的官方教程[http://sdedit.sourceforge.net/index.html](http://sdedit.sourceforge.net/index.html)
 
-# 综述
+# 概述
 Quick Sequence Diagram Editor 是一个使用对象和消息文本来创建UML序列图的工具。关于对象和消息的描述遵循一套简单的[语法](http://sdedit.sourceforge.net/enter_text/index.html)。  
 
 该工具支持活动者(actor)，构造器(constructors)，析构器(destructors)， 线程和可用于表达条件与循环的注释(见[示例](http://sdedit.sourceforge.net/example/index.html))。  
